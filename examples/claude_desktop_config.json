@@ -1,0 +1,12 @@
+{
+  "_comment": "Merge the `mcpServers.marginalia` entry into ~/Library/Application Support/Claude/claude_desktop_config.json (macOS). After saving, fully quit (⌘Q) and relaunch Claude Desktop. NOTE: keep this project OUT of ~/Library/CloudStorage/* — macOS blocks Claude Desktop from exec'ing binaries inside cloud-sync folders.",
+  "mcpServers": {
+    "marginalia": {
+      "command": "/Users/sagar.khanna/marginalia/.venv/bin/marginalia",
+      "args": ["serve"],
+      "env": {
+        "MARGINALIA_HOME": "/Users/sagar.khanna/.marginalia"
+      }
+    }
+  }
+}

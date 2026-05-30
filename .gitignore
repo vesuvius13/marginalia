@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.db
+*.db-journal
+.marginalia/
+.DS_Store
+
+# Don't commit users' real Kindle export files — they often contain personal annotations.
+# The synthetic demo file at examples/clippings_demo.txt is intentionally tracked.
+My Clippings.txt
+**/My Clippings.txt
